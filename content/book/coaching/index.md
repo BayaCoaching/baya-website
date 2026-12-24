@@ -11,7 +11,7 @@ Cal("init", "hour-session", {origin:"https://app.cal.com"});
   Cal.ns["hour-session"]("inline", {
     elementOrSelector:"#my-cal-inline-hour-session",
     config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true","theme":"light"},
-    calLink: "bayacoaching/hour-session",
+    calLink: "bayacoaching.com/hour-session",
   });
 
   Cal.ns["hour-session"]("ui", {"theme":"light","hideEventTypeDetails":false,"layout":"month_view"});
