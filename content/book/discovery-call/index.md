@@ -3,20 +3,20 @@ title: Discovery Call
 ---
 {{< rawhtml >}}
 <!-- Cal inline embed code begins -->
-<div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-consultation-no-charge"></div>
+<div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-consultation"></div>
 <script type="text/javascript">
   (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-Cal("init", "consultation-no-charge", {origin:"https://app.cal.com"});
+Cal("init", "consultation", {origin:"https://app.cal.com"});
 Cal.config = Cal.config || {};
 Cal.config.forwardQueryParams = true;
 
-  Cal.ns["consultation-no-charge"]("inline", {
-    elementOrSelector:"#my-cal-inline-consultation-no-charge",
+  Cal.ns.consultation("inline", {
+    elementOrSelector:"#my-cal-inline-consultation",
     config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true"},
-    calLink: "bkbeaudry/consultation-no-charge",
+    calLink: "bayacoaching.com/consultation",
   });
 
-  Cal.ns["consultation-no-charge"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+  Cal.ns.consultation("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
   </script>
   <!-- Cal inline embed code ends -->
 {{< /rawhtml >}}
