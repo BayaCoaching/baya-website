@@ -1,7 +1,6 @@
 ---
-title: 'Dream Analysis'
+title: Discovery Call
 ---
-
 {{< rawhtml >}}
 <div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-dream-analysis"></div>
 <script type="text/javascript">
