@@ -1,16 +1,16 @@
-baseURL = "https://www.innervoicepower.com"
+baseURL = "https://www.BayaCoaching.com"
 languageCode = "en-us"
-title = "Inner Voice Coaching"
+title = "Baya Coaching"
 disableKinds = ["taxonomy"]
 enableRobotsTXT = "true"
 summaryLength = 30
 copyright = "Béa Beaudry"
 [params]
-  description = "Where Your Power Resides"
+  description = ""
   logo = "android-chrome-192x192.png"
   donation_url = ""
   contact = ""
-  copyrighturl = "https://www.innervoicepower.com"
+  copyrighturl = "https://www.BayaCoaching.com"
   address1 = ""
   address2 = ""
 [markup]
