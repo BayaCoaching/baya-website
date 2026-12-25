@@ -35,7 +35,7 @@ copyright = "Béa Beaudry"
     weight = 12
 
   [[menus.main]]
-    name = "About Me"
+    name = "About"
     url = "/about/"
     weight = 20
 
