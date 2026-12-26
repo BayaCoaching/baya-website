@@ -25,7 +25,7 @@ I help people move from being controlled by old patterns formed in childhood to 
 
 ##Understanding Your Inner World  :
 
-My Trauma Recovery Coaching focuses on working with childhood trauma that created a strong inner critic and a shameful sense of self. This type of trauma can result in disconnection in relationships; relationships we have with ourselves and with others. It may be we either lash out at others or turn within and punish ourselves when we feel threatened which can result in damaged relationships and sometimes depression.
+My Coaching focuses on working with childhood trauma that created a strong inner critic and a shameful sense of self. This type of trauma can result in disconnection in relationships; relationships we have with ourselves and with others. It may be we either lash out at others or turn within and punish ourselves when we feel threatened which can result in damaged relationships and sometimes depression.
 
 My objective is to help my clients open up to a more authentic and fulfilling life through awareness and self-compassion.
 
