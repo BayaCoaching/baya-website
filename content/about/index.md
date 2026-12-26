@@ -11,7 +11,7 @@ title: "Walking the Path Home to Yourself"
 
 **Nature** I believe we are all intimately connected to nature, and that nature brings us back to our true Self: calm, clarity, connectedness, curiosity, compassion, and courage. I find this for myself in my garden.
 
-**Start with a conversation** Book a $15 discovery call to see whether we are a good fit.Coaching is not therapy and does not replace it. If something needs more than coaching, I will help you find the right support.
+**Start with a conversation** Book a $15 discovery call to see whether we are a good fit. Coaching is not therapy and does not replace it. If something needs more than coaching, I will help you find the right support.
 
 
 {{< /alt-image >}}
