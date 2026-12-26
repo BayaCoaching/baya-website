@@ -4,7 +4,7 @@
 ---
 {{< alt-image src="img/img1new.jpg" >}}
 
-## Trauma Recovery Coaching
+## Working Toward a Fulfilled Life in Retirement
 
 <p align="center"><strong>Do you tell yourself, “If people really knew me, they wouldn’t like me”</strong></p>
 
@@ -23,7 +23,7 @@ I help people move from being controlled by old patterns formed in childhood to 
 
 {{< alt-image src="img/img2new.jpg" >}}
 
-## Trauma Recovery:
+##Understanding Your Inner World  :
 
 My Trauma Recovery Coaching focuses on working with childhood trauma that created a strong inner critic and a shameful sense of self. This type of trauma can result in disconnection in relationships; relationships we have with ourselves and with others. It may be we either lash out at others or turn within and punish ourselves when we feel threatened which can result in damaged relationships and sometimes depression.
 
