@@ -6,18 +6,15 @@
 
 ## Working Toward a Fulfilled Life in Retirement
 
-<p align="center"><strong>Do you tell yourself, “If people really knew me, they wouldn’t like me”</strong></p>
+<p align="center"><strong>You have built a life. Do you feel at home in yourself?”</strong></p>
 
+If you’ve ever wondered what’s wrong with you, nothing is. The patterns that once protected you may simply no longer serve you. Together we can get curious about them, understand them, and make room to choose something different. My hope is that you come to believe: I am worthy. I am lovable. I can trust myself. I can be myself, connect deeply with others, and experience joy.
 
+I’m Baya Beaudry, a Transpersonal Trauma Recovery Coach. “Transpersonal” means I look at the whole person: mind, body and spirit. I work with adults in their 50s and beyond who are retiring, or thinking about it, and want to understand why old patterns keep showing up: the guilt when you rest, the urge to go quiet in an argument, the voice that says you should be doing more.
 
-<p align="center"><strong>Do you then ask yourself, ‘What’s wrong with me? Why can’t I get things right?”</strong></p>
+We work with the different Parts of you, the inner voices and reactions that show up in different situations, especially those formed in childhood to protect you. We do not dig through the past to solve a problem. We notice what you are telling yourself now. We go only as fast as your nervous system can handle, and you make the decisions. Once you see that these Parts began as protectors, you can work with them so they are not in charge of how you react, and respond with more confidence, compassion and choice.
 
-Well, nothing is wrong with you. The patterns you have that once protected you may simply no longer serve you. Together, we can become curious about those patterns, understand them, and create the freedom to choose something different.
-My goal for you is for you to believe: I am worthy. I am lovable. I can trust myself. I can be myself, connect deeply with others, and experience joy.”
-
-I help people move from being controlled by old patterns formed in childhood to living from their wisest, most authentic self. We work with the different parts of your personality—especially those shaped by childhood experiences. We do not rehash the past to figure out a problem.  We observe what we are telling ourselves now. By observing parts of ourselves we do not like and recognizing they were shaped to protect us a child, we learn they exist to protect us. But since we are now adults, we can learn how to work with them so they are not in charge of how we react. We can learn to control emotional responses so you can feel more confident, compassionate, and in control of the choices we make. Beyond this, I offer spiritual guidance that could help you discover the deeper strengths and traits you were born with but may have hidden. This deeper work leads to a truly authentic life where you experience greater freedom and joy and recognize your connection with others and the world around you, this may naturally lead you to want to contribute your gifts in meaningful ways.
-
-##### **[Contact me](./contact) for a 15 minute Discovery Call.**
+For those who wish it, I also bring Spiritual Awareness: a look at the deeper strengths and qualities you were born with and may have hidden.
 
 {{< /alt-image >}}
 
@@ -25,44 +22,25 @@ I help people move from being controlled by old patterns formed in childhood to 
 
 ## Understanding Your Inner World
 
-My Coaching focuses on working with childhood trauma that created a strong inner critic and a shameful sense of self. This type of trauma can result in disconnection in relationships; relationships we have with ourselves and with others. It may be we either lash out at others or turn within and punish ourselves when we feel threatened which can result in damaged relationships and sometimes depression.
-
-My objective is to help my clients open up to a more authentic and fulfilling life through awareness and self-compassion.
-
-My premise of understanding is based on the fact that we are all worthy and loving at our core and we all deserve to be loved and in supportive relationships.
-
-My process is to educate my clients on how the body responds to ongoing traumatic events and how those coping mechanisms keep us stuck in the past when we were dependent on our caregivers for love and attention but did not get what we needed. Trauma is embodied in us and needs to be addressed from the body as well as the mind.
-
-We do not need to be fixed. We need to embrace the different parts of ourselves with understanding and self-compassion to be able to live our lives more fully.
+My coaching supports adults who carry the effects of childhood experiences: a strong inner critic and a sense of shame about who they are. These patterns can disconnect us from ourselves and from others. Under threat, we may lash out, or turn inward and punish ourselves, and relationships can suffer.
+My aim is to help you open to a more authentic and fulfilling life through awareness and self-compassion.
+I start from the belief that we are all worthy and loving at our core, and that we all deserve love and supportive relationships.
+I share what is known about how the body responds to ongoing stress. As children, we depended on caregivers for love and attention we did not always receive, and the coping patterns we built then can keep us stuck in the past. Because these patterns live in the body as well as the mind, we pay attention to both: what you notice in your body and what you tell yourself.
+You do not need to be fixed. We make room for each Part of you with understanding and self-compassion so you can live more fully. This work can bring less reactivity, more ease in your relationships, and a clearer sense of what you want from this next chapter of life.
 {{< /alt-image >}}
 
 {{< alt-image src="img/img3.jpg" >}}
 
-## Techniques I Use
+## How We Work Together
 
-**Psychosynthesis**
-Working with our sub-Personalities (our Parts), we can see and understand our beliefs created through emotions.
-The sub-personalities reside in the sub-conscious and in a sense, they act out our beliefs.
-By examining them, we bring our beliefs into the light for examination and look at the conflicting beliefs
-held by different parts. Some of these beliefs are created in childhood and no longer serve who we are
- today. In becoming aware of these thoughts we hold, we give ourselves the space to choose what
- decision to make for any situation.
+In our work together, I help you get to know your Parts, understand where they began, and respond to life with more choice and self-compassion.
 
-Archetypes and Dream Analysis
-My work also includes identifying Archetypes and doing Dream Analysis. Archetypes are universal patterns in the collective unconscious.
-We are all a part of forming and maintaining these patterns and they are played out in our lives.
-Knowing the archetypes that work strongest in us gives us insights into where our power lies.
+**Psychosynthesis and Parts work** The approach I draw on is called psychosynthesis. It starts from the idea that each of us has many inner Parts, each with its own beliefs, many formed in childhood. As we get to know them, we can see them from an adult point of view and choose how to respond. It also looks beyond the Parts to a deeper spiritual center, where we feel connected to nature and to each other, and to the love and compassion available to all of us. I call this Spiritual Awareness.
 
-Dream analysis brings out repressed aspects of our unconscious personality.
-It bring our parts into a sharper focus letting us know where we might pay more attention
-and increase awareness.
+**Developing Spiritual Awareness** As an aspect of my coaching, we can move into exploring Spiritual Awareness. The more time you spend in your true Self, the calm and wise center of who you are, the more you slow down and are present in the world. You become more aware of the flow of nature and its beauty. You rediscover creativity. You become more authentically yourself, and you feel joy and gratitude at being alive because you know you belong. I believe this is also how we begin to recognize our purpose, with our intuition pointing the way. It takes practice to learn when to follow it and when to wait until you are ready, and I help you with that practice.
 
-Spiritual Awareness
-Spiritual awareness is recognizing our connection to the Divine, eternal Self and/or the interconnected nature
-of all things. It involves a deeper awareness of our true nature, purpose and relationship within the
-universe.
-Mindfulness and awareness helps us become more aware of this interconnectedness. It makes us aware of how we
-perceive ourselves, others and the world. As we examine and sooth our inner voices, we come to honor our worthiness, love,
-our specialness and how we fit into the all.
+**What a session looks like** Sessions are led by what you wish to achieve. What feels unsettled or unclear as you step into this new phase of life? I listen and ask questions while you uncover how your Parts think and relate to each other. As your Self becomes more present, you have greater access to your inner knowing and our sessions help you open up and feel at home in who you already are.
+
+##### **[Contact me](./contact) for a 15 minute Discovery Call.**
 
 {{< /alt-image >}}
