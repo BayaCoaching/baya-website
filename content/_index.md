@@ -14,8 +14,6 @@ I’m Baya Beaudry, a Transpersonal Trauma Recovery Coach. “Transpersonal” m
 
 We work with the different Parts of you, the inner voices and reactions that show up in different situations, especially those formed in childhood to protect you. We do not dig through the past to solve a problem. We notice what you are telling yourself now. We go only as fast as your nervous system can handle, and you make the decisions. Once you see that these Parts began as protectors, you can work with them so they are not in charge of how you react, and respond with more confidence, compassion and choice.
 
-For those who wish it, I also bring Spiritual Awareness: a look at the deeper strengths and qualities you were born with and may have hidden.
-
 {{< /alt-image >}}
 
 {{< alt-image src="img/img2new.jpg" >}}
