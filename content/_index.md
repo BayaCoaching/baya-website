@@ -8,7 +8,7 @@
 
 <p align="center"><strong>You have built a life. Do you feel at home in yourself?”</strong></p>
 
-If you’ve ever wondered what’s wrong with you, nothing is. The patterns that once protected you may simply no longer serve you. Together we can get curious about them, understand them, and make room to choose something different. My hope is that you come to believe: I am worthy. I am lovable. I can trust myself. I can be myself, connect deeply with others, and experience joy.
+If you’ve ever wondered what’s wrong with you, nothing is. What you feel is the pull of patterns you learned as a child, when you did whatever you needed to feel safe and loved. Those protective patterns can still shape your decisions and reactions today, even when they no longer serve you. Together we can get curious about them, understand them, and make room to choose something different. My hope is that you come to believe: I am worthy. I am lovable. I can trust myself. I can be myself, connect deeply with others, and experience joy.
 
 I’m Baya Beaudry, a Transpersonal Trauma Recovery Coach. “Transpersonal” means I look at the whole person: mind, body and spirit. I work with adults in their 50s and beyond who are retiring, or thinking about it, and want to understand why old patterns keep showing up: the guilt when you rest, the urge to go quiet in an argument, the voice that says you should be doing more.
 
